@@ -1,0 +1,64 @@
+name: Film suggestion
+description: Suggest a film I should watch
+title: "[Film]: "
+labels:
+  - suggestion
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Film title
+      description: What film should I watch?
+      placeholder: "Example: In the Mood for Love"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "Example: 2000"
+    validations:
+      required: false
+  - type: input
+    id: director
+    attributes:
+      label: Director
+      placeholder: "Example: Wong Kar-wai"
+    validations:
+      required: false
+  - type: dropdown
+    id: vibe
+    attributes:
+      label: What kind of watch is it?
+      options:
+        - Essential classic
+        - Fun watch
+        - Weird or challenging
+        - Beautifully made
+        - Comfort film
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why should I watch it?
+      description: Give me the pitch.
+      placeholder: "What makes this worth my time?"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where can I watch it?
+      description: Streaming service, rental link, cinema, library, or unknown.
+      placeholder: "Example: MUBI, Criterion, Prime rental, Blu-ray"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: I checked that this film has not already been suggested in open issues.
+          required: false
